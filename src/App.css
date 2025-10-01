@@ -6,6 +6,7 @@
 
 @theme {
   --font-montserrat: "Montserrat", sans-serif; 
+  --color-desc:#29363D;
   --color-primary:#00BDB6;
   --color-bghero:#E4F6F6;
   --color-TextLigtColor:#627884;

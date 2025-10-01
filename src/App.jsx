@@ -1,14 +1,25 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
+import Navbar from './components/navbar.jsx'
+import Hero from './components/hero.jsx'
+import Tentang from './components/tentang.jsx'
+import Kalkulator from './components/kalkulator.jsx'
+import Quiz from './components/quiz.jsx'
+import Edukasi from './components/edukasi.jsx'
+import Kontak from './components/kontak.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      
+      <Navbar />
+      <Hero />
+      <Tentang />
+      <Kalkulator />
+      <Quiz />
+      <Edukasi />
+      <Kontak />
     </>
   )
 }

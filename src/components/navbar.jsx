@@ -9,9 +9,9 @@ function Navbar() {
   const menus = ["Beranda", "Tentang", "Kalkulator", "Quiz", "Edukasi", "Kontak"];
 
   return (
-    <nav className='flex justify-between items-center  px-8 py-4 md:px-64 shadow fixed w-full z-50 '>
+    <nav className='flex justify-between items-center px-8 py-4 lg:px-32 shadow fixed w-full z-50 bg-white'>
       <div className="font-montserrat text-primary font-bold text-2xl">Langkah Sehat</div>
-      <button onClick={() => setIsOpen(!isOpen)} className='max-w-[40px] md:hidden cursor-pointer'>
+      <button onClick={() => setIsOpen(!isOpen)} className='max-w-[40px] lg:hidden cursor-pointer'>
         <img src={Hamburger} />
       </button>
 
@@ -50,7 +50,7 @@ function Navbar() {
 
       </div>
 
-      <ul className="hidden md:flex space-x-6 font-montserrat font-semibold">
+      <ul className="hidden lg:flex xl:space-x-6 font-montserrat font-semibold">
         {menus.map((menu) => (
           <li key={menu}>
             <a

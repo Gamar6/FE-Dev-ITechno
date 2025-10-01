@@ -3,10 +3,12 @@ import People from '../assets/people.svg'
 import Clock from '../assets/clock.svg'
 import Panah from '../assets/arrow.svg'
 
+
 const edukasi = () => {
   return (
     <section id="edukasi" className="mt-[120px]">
       <div className="flex flex-col justify-center items-center bg-[#ECFAFB] py-[70px] px-[24px]">
+
         <div className="flex flex-col justify-center items-center text-center font-montserrat text-3xl font-bold text-[#29363D]">
           Artikel Edukasi
           <div className="flex justify-center items-center w-[100px] h-[3px] bg-[#00BDB6] mt-5 mb-8"></div>
